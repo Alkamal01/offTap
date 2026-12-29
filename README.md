@@ -2,6 +2,8 @@
 
 # offTap
 
+[![CI](https://github.com/Alkamal01/offTap/actions/workflows/ci.yml/badge.svg)](https://github.com/Alkamal01/offTap/actions/workflows/ci.yml)
+
 Lightning payments in Hausa over USSD and voice, for traders in Northern Nigeria whose bank network and mobile data keep failing. Every wallet is driven through Nostr Wallet Connect (NIP-47), whether offTap opened it for you or you brought your own.
 
 **[Watch the 3-minute demo](https://youtu.be/4w6BLyX_EiQ)** · [Try the live simulator](https://offtap.onrender.com/sim) · [Slides](docs/offTap-presentation.pdf)
@@ -240,6 +242,11 @@ npm test
 - [Threat model](docs/threat-model.md): what is protected, from whom, and what is not
 - [Deploying](docs/deploy.md): hosting requirements, settings and Africa's Talking callback URLs
 - [Original concept brief](docs/project-brief.md): where the idea started, with notes on what changed
+- [Roadmap](ROADMAP.md): what comes next: savings groups held by market associations, reached from any phone
+
+## Contributing
+
+offTap is open source and looking for help with code, Hausa and other African languages, field testing and security review. Start with [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## Licence
 
