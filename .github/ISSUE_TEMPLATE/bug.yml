@@ -1,0 +1,19 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: Steps, what you expected and what you saw. Never paste a real PIN, NWC string or someone else's phone number.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Where
+      options: [USSD, Voice, SMS, Wallet linking, Simulator, CLI, Deployment, Other]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Version or commit

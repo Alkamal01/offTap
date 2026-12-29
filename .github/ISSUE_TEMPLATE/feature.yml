@@ -1,0 +1,13 @@
+name: Idea or feature
+description: Something offTap should do
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Who needs it and why
+      description: Describe the trader or user and the problem they hit.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you suggest

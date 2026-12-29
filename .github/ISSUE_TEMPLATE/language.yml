@@ -1,0 +1,16 @@
+name: Language
+description: A wrong word, an unclear prompt, or a new language
+labels: [language]
+body:
+  - type: input
+    attributes:
+      label: Language
+      placeholder: Hausa, Yoruba, Swahili...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What should change
+      description: The current text, what it should say, and why.
+    validations:
+      required: true
